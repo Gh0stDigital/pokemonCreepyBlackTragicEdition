@@ -1,0 +1,63 @@
+{
+  "input": "Creepy_Black_Mu_v106.gb",
+  "input_sha256": "f03c5a36d760bdf8413e2724b0c45e8cd4f42df5a064052059a4ae6286346cfc",
+  "sha256": "0c444d8b19bfcfdddf77f70d62987c4eda431c8c36ad39984ea058bb3d90a1db",
+  "size": 1048576,
+  "reviewed_guard_exceptions": [
+    [
+      "NUGGET BRIDGE Rocket: join speech -> join107",
+      "the call printed his join speech; the code after it only sets flags / loads hl,de again (21 2d d7 ...) and never reads registers from PrintText",
+      "[\"call $3c94 at 32:4157 with changed ['h', 'l']\", \"call $3c94 at 32:5886 with changed ['h', 'l']\", \"call $3c94 at 32:589a with changed ['h', 'l']\", \"jp $3c94 at 32:58a9 with changed ['h', 'l']\", \"jp $3c94 at 32:5880 with changed ['h', 'l']\", \"call $3c94 at 32:5886 with changed ['h', 'l']\", \"call $3c94 at 32:589a with changed ['h', 'l']\", \"jp $3c94 at 32:58a9 with changed ['h', 'l']\", \"jp $3c94 at 32:5880 with changed ['h', 'l']\", \"call $3c94 at 32:411b with changed ['h', 'l']\", \"call $3c94 at 32:5886 with changed ['h', 'l']\", \"call $3c94 at 32:589a with changed ['h', 'l']\", \"jp $3c94 at 32:58a9 with changed ['h', 'l']\", \"jp $3c94 at 32:5880 with changed ['h', 'l']\", \"call $3c94 at 32:5886 with changed ['h', 'l']\", \"call $3c94 at 32:589a with changed ['h', 'l']\", \"jp $3c94 at 32:58a9 with changed ['h', 'l']\", \"jp $3c94 at 32:5880 with changed ['h', 'l']\", \"call $3c94 at 32:414b with changed ['h', 'l']\", \"call $3c94 at 32:5886 with changed ['h', 'l']\", \"call $3c94 at 32:589a with changed ['h', 'l']\", \"jp $3c94 at 32:58a9 with changed ['h', 'l']\", \"jp $3c94 at 32:5880 with changed ['h', 'l']\", \"call $3c94 at 32:412a with changed ['h', 'l']\", \"call $3c94 at 32:5886 with changed ['h', 'l']\", \"call $3c94 at 32:589a with changed ['h', 'l']\", \"jp $3c94 at 32:58a9 with changed ['h', 'l']\", \"jp $3c94 at 32:5880 with changed ['h', 'l']\", \"call $3c94 at 32:4139 with changed ['h', 'l']\", \"call $3c94 at 32:5886 with changed ['h', 'l']\", \"call $3c94 at 32:589a with changed ['h', 'l']\", \"jp $3c94 at 32:58a9 with changed ['h', 'l']\", \"jp $3c94 at 32:5880 with changed ['h', 'l']\", \"call $3c94 at 32:413f with changed ['h', 'l']\", \"call $3c94 at 32:5886 with changed ['h', 'l']\", \"call $3c94 at 32:589a with changed ['h', 'l']\", \"jp $3c94 at 32:58a9 with changed ['h', 'l']\", \"jp $3c94 at 32:5880 with changed ['h', 'l']\", \"jp $3c94 at 14:00dd with changed ['h', 'l']\", \"jp $3c94 at 14:00dd with changed ['h', 'l']\", \"jp $3c94 at 14:00dd with changed ['h', 'l']\", \"jp $3c94 at 2f:763a with changed ['h', 'l']\", \"jp $3c94 at 2f:762f with changed ['h', 'l']\", \"jp $3c94 at 2f:763a with changed ['h', 'l']\", \"jp $3c94 at 2f:762f with changed ['h', 'l']\", \"jp $3c94 at 2f:763a with changed ['h', 'l']\", \"jp $3c94 at 2f:762f with changed ['h', 'l']\", \"jp $3c94 at 2f:763a with changed ['h', 'l']\", \"jp $3c94 at 2f:762f with changed ['h', 'l']\", \"jp $3c94 at 2f:763a with changed ['h', 'l']\", \"jp $3c94 at 2f:762f with changed ['h', 'l']\", \"jp $3c94 at 2f:763a with changed ['h', 'l']\", \"jp $3c94 at 2f:762f with changed ['h', 'l']\", \"jp $3c94 at 2f:763a with changed ['h', 'l']\", \"jp $3c94 at 2f:762f with changed ['h', 'l']\", \"jp $3c94 at 2f:763a with changed ['h', 'l']\", \"jp $3c94 at 2f:762f with changed ['h', 'l']\", \"jp $3c94 at 2f:763a with changed ['h', 'l']\", \"jp $3c94 at 2f:762f with changed ['h', 'l']\", \"jp $3c94 at 2f:763a with changed ['h', 'l']\", \"jp $3c94 at 2f:762f with changed ['h', 'l']\", \"jp $3c94 at 2f:763a with changed ['h', 'l']\", \"jp $3c94 at 2f:762f with changed ['h', 'l']\", \"jp $3c94 at 2f:763a with changed ['h', 'l']\", \"jp $3c94 at 2f:762f with changed ['h', 'l']\", \"jp $3c94 at 14:00dd with changed ['h', 'l']\", \"jp $3c94 at 14:00dd with changed ['h', 'l']\"]"
+    ],
+    [
+      "NUGGET BRIDGE Rocket: after-battle line -> aft107",
+      "followed by jp TextScriptEnd: nothing reads registers",
+      "[\"call $3c94 at 32:4157 with changed ['h', 'l']\", \"call $3c94 at 32:5886 with changed ['h', 'l']\", \"call $3c94 at 32:589a with changed ['h', 'l']\", \"jp $3c94 at 32:58a9 with changed ['h', 'l']\", \"jp $3c94 at 32:5880 with changed ['h', 'l']\", \"call $3c94 at 32:5886 with changed ['h', 'l']\", \"call $3c94 at 32:589a with changed ['h', 'l']\", \"jp $3c94 at 32:58a9 with changed ['h', 'l']\", \"jp $3c94 at 32:5880 with changed ['h', 'l']\", \"call $3c94 at 32:411b with changed ['h', 'l']\", \"call $3c94 at 32:5886 with changed ['h', 'l']\", \"call $3c94 at 32:589a with changed ['h', 'l']\", \"jp $3c94 at 32:58a9 with changed ['h', 'l']\", \"jp $3c94 at 32:5880 with changed ['h', 'l']\", \"call $3c94 at 32:5886 with changed ['h', 'l']\", \"call $3c94 at 32:589a with changed ['h', 'l']\", \"jp $3c94 at 32:58a9 with changed ['h', 'l']\", \"jp $3c94 at 32:5880 with changed ['h', 'l']\", \"call $3c94 at 32:414b with changed ['h', 'l']\", \"call $3c94 at 32:5886 with changed ['h', 'l']\", \"call $3c94 at 32:589a with changed ['h', 'l']\", \"jp $3c94 at 32:58a9 with changed ['h', 'l']\", \"jp $3c94 at 32:5880 with changed ['h', 'l']\", \"call $3c94 at 32:412a with changed ['h', 'l']\", \"call $3c94 at 32:5886 with changed ['h', 'l']\", \"call $3c94 at 32:589a with changed ['h', 'l']\", \"jp $3c94 at 32:58a9 with changed ['h', 'l']\", \"jp $3c94 at 32:5880 with changed ['h', 'l']\", \"call $3c94 at 32:4139 with changed ['h', 'l']\", \"call $3c94 at 32:5886 with changed ['h', 'l']\", \"call $3c94 at 32:589a with changed ['h', 'l']\", \"jp $3c94 at 32:58a9 with changed ['h', 'l']\", \"jp $3c94 at 32:5880 with changed ['h', 'l']\", \"call $3c94 at 32:413f with changed ['h', 'l']\", \"call $3c94 at 32:5886 with changed ['h', 'l']\", \"call $3c94 at 32:589a with changed ['h', 'l']\", \"jp $3c94 at 32:58a9 with changed ['h', 'l']\", \"jp $3c94 at 32:5880 with changed ['h', 'l']\", \"jp $3c94 at 14:00dd with changed ['h', 'l']\", \"jp $3c94 at 14:00dd with changed ['h', 'l']\", \"jp $3c94 at 14:00dd with changed ['h', 'l']\", \"jp $3c94 at 2f:763a with changed ['h', 'l']\", \"jp $3c94 at 2f:762f with changed ['h', 'l']\", \"jp $3c94 at 2f:763a with changed ['h', 'l']\", \"jp $3c94 at 2f:762f with changed ['h', 'l']\", \"jp $3c94 at 2f:763a with changed ['h', 'l']\", \"jp $3c94 at 2f:762f with changed ['h', 'l']\", \"jp $3c94 at 2f:763a with changed ['h', 'l']\", \"jp $3c94 at 2f:762f with changed ['h', 'l']\", \"jp $3c94 at 2f:763a with changed ['h', 'l']\", \"jp $3c94 at 2f:762f with changed ['h', 'l']\", \"jp $3c94 at 2f:763a with changed ['h', 'l']\", \"jp $3c94 at 2f:762f with changed ['h', 'l']\", \"jp $3c94 at 2f:763a with changed ['h', 'l']\", \"jp $3c94 at 2f:762f with changed ['h', 'l']\", \"jp $3c94 at 2f:763a with changed ['h', 'l']\", \"jp $3c94 at 2f:762f with changed ['h', 'l']\", \"jp $3c94 at 2f:763a with changed ['h', 'l']\", \"jp $3c94 at 2f:762f with changed ['h', 'l']\", \"jp $3c94 at 2f:763a with changed ['h', 'l']\", \"jp $3c94 at 2f:762f with changed ['h', 'l']\", \"jp $3c94 at 2f:763a with changed ['h', 'l']\", \"jp $3c94 at 2f:762f with changed ['h', 'l']\", \"jp $3c94 at 2f:763a with changed ['h', 'l']\", \"jp $3c94 at 2f:762f with changed ['h', 'l']\", \"jp $3c94 at 14:00dd with changed ['h', 'l']\", \"jp $3c94 at 14:00dd with changed ['h', 'l']\"]"
+    ]
+  ],
+  "labels": {
+    "ask107": "0x4100",
+    "ask107.no": "0x4148",
+    "ask107.rec": "0x4154",
+    "join107": "0x7200",
+    "aft107": "0x7217",
+    "t_ask": "0x4160",
+    "t_yes": "0x420f",
+    "t_title": "0x423b",
+    "t_init": "0x425f",
+    "t_no": "0x42ea",
+    "t_after": "0x4323"
+  },
+  "changes": [
+    {
+      "offset": "0xc8100",
+      "before": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "after": "afea57d4fa6cd4a7c0fa4ad8e60ffe042842fe02d8fe04d0216041cd943ccd2e36fa26cca72021210f42cd943c214ad87ee6f0f60477213b42cd943c215f42cd943c3e01ea57d4c921ea42cd943c3e02ea57d4c9212343cd943c3e01ea57d4c90087aeaba37faeade8e8e85198aeb4e4a47fb3a7a47faaa8a34fa5b1aeac7f8f8496938491f455a0b1a4adbe7fb8aeb4e6518eb4b17faca0ad7fa0b37fb3a7a44f8c949284948c7fb3aeaba37fb4b255a0abab7fa0a1aeb4b37fb8aeb4e85193a7a47fb6a0b87fb8aeb44fa7a0ada3aba4a37f81918e828ae8e8e85588acafb1a4b2b2a8b5a4e85192aee8e8e85183ae7fb8aeb47fb6a0adb37fb3ae4fa9aea8ad7f9384808c7f918e828a8493e6570087a0a7a0a7a0e77f887faaada4b64fa8b3e75196a4aba2aeaca47fb3ae7f9384808c4f918e828a8493e75800527fa1a4a2a0aca47fa04f9384808c7f918e828a84935591848291948893e7500b06500085b1aeac7fadaeb67faeadf44fb8aeb4e4a47fa07f91848291948893e85186ae7fb3ae7fb3a7a47f86808c844f828e918d84917fa8ad7f82848b80838e8d5582889398e85198aeb4bcab7fa1a47fa5b4ababb84fa8ada8b3a8a0b3a4a37fb3a7a4b1a4e85183aeadbe7faaa4a4af7fb3a7a44fa1aeb2b27fb6a0a8b3a8ada6f45591848291948893e858008daee651e8e8e896a7a0b37fa07fb6a0b2b3a44faea57fb3a0aba4adb3e8518e8af47fb8aeb47fada4a4a34fa2aeadb5a8ada2a8ada6e75800918e828a84939c7f96a7a0b37fa0b1a44fb8aeb47fb2b3a8abab7fa3aea8ada655a7a4b1a4f47f91848291948893e65186a4b37fb3ae7fb3a7a47f86808c844f828e918d84917fa8ad7f82848b80838e8d5582889398e758",
+      "name": "Bank 32: v107 NUGGET BRIDGE join question (ask107) + texts"
+    },
+    {
+      "offset": "0x53200",
+      "before": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "after": "e52100410632cd1836e1fa57d4a7ca943c3dc0e1c30425e52100410632cd1836e1fa57d4a7c0c3943c",
+      "name": "Bank 14: v107 NUGGET BRIDGE Rocket stubs (join107 / aft107)"
+    },
+    {
+      "offset": "0x514cd",
+      "before": "cd943c",
+      "after": "cd0072",
+      "name": "NUGGET BRIDGE Rocket: join speech -> join107"
+    },
+    {
+      "offset": "0x514fc",
+      "before": "cd943c",
+      "after": "cd1772",
+      "name": "NUGGET BRIDGE Rocket: after-battle line -> aft107"
+    },
+    {
+      "offset": "0x134",
+      "before": "435245455059204d5520563130360000",
+      "after": "435245455059204d5520563130370000",
+      "name": "Branch identity"
+    }
+  ]
+}
