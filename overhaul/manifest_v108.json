@@ -1,0 +1,51 @@
+{
+  "input": "Creepy_Black_Mu_v107.gb",
+  "input_sha256": "0c444d8b19bfcfdddf77f70d62987c4eda431c8c36ad39984ea058bb3d90a1db",
+  "sha256": "3c261c8675e81317986747c65084e43811fb43f35baa85ed4f7f3c6cd854f49e",
+  "size": 1048576,
+  "reviewed_guard_exceptions": [
+    [
+      "GAME CORNER guard: first line -> gcj107",
+      "the call printed his first line; the battle setup after it reloads every register it uses (21 2d d7 ...)",
+      "[\"call $3c94 at 32:4d34 with changed ['h', 'l']\", \"call $3c94 at 32:4d34 with changed ['h', 'l']\", \"call $3c94 at 32:5886 with changed ['h', 'l']\", \"call $3c94 at 32:589a with changed ['h', 'l']\", \"jp $3c94 at 32:58a9 with changed ['h', 'l']\", \"jp $3c94 at 32:5880 with changed ['h', 'l']\"]"
+    ]
+  ],
+  "labels": {
+    "gc108": "0x4d20",
+    "gcj107": "0x7300",
+    "gcs107": "0x7314",
+    "t_rec": "0x4d50"
+  },
+  "changes": [
+    {
+      "offset": "0xc8d20",
+      "before": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "after": "afea57d4fa6cd4a7c0fa4ad8e60ffe04c021504dcd943c214ad87ee6f0f605773e01ea5fd6ea57d4afe0b4e0b3e0b2c900e8e8e896a0a8b37fa07fb2a4a2e8518ea7f47f887fb2a4a4e87f98aeb4e4a44fb3a7a0b37fada4b67f91848291948893e85187a4a0b1a37fb8aeb4e4a44fafb1a4b3b3b87fa3a0ada6a4b1aeb4b2e85196a4ababf47fa7b4b1b1b84fa8adb2a8a3a47fb2ae7fb3a7a455818e92927fa2a0ad7fb1a4a0ababb855b2a8b9a47fb8aeb47fb4afe85183aeadbe7fb2b3a0b1b37fa0adb84fb3b1aeb4a1aba47fb6a8b3a77fb3a7a455aeb3a7a4b17faca4aca1a4b1b2f455b3a7aeb4a6a7e8e8e8518eb17fb3a7a4b1a4bcab7fa1a44fb3b1aeb4a1aba4e858",
+      "name": "Bank 32: v108 GAME CORNER guard lets the RECRUIT in (gc108 + text)"
+    },
+    {
+      "offset": "0x4b300",
+      "before": "00000000000000000000000000000000000000000000000000000000000000",
+      "after": "cd943c21204d0632cd1836fa57d4a7c8e1c30425fa4ad8e60ffe05c8c34071",
+      "name": "Bank 12: v108 GAME CORNER guard stubs (gcj107 / gcs107)"
+    },
+    {
+      "offset": "0x48ea1",
+      "before": "cd943c",
+      "after": "cd0073",
+      "name": "GAME CORNER guard: first line -> gcj107"
+    },
+    {
+      "offset": "0x48c26",
+      "before": "cd4071",
+      "after": "cd1473",
+      "name": "GAME CORNER guard after battle: gc74 call -> gcs107 (then gc74)"
+    },
+    {
+      "offset": "0x134",
+      "before": "435245455059204d5520563130370000",
+      "after": "435245455059204d5520563130380000",
+      "name": "Branch identity"
+    }
+  ]
+}
